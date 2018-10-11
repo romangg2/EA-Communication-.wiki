@@ -41,7 +41,7 @@ Eric Gunderson (CEO) </td>
 <td>Roy Ng (COO)</td>
 <td>Stephanie Barrales</td>
 <td><lu> Communication: <b>Slack</b> 
-<li>I prefer scheduling live to get it over with =) - when you can! since my slack is disgusting i am a bit slow or call my cell 650-703-3793 even though you are at your desk</li>
+<li>Prefers scheduling live to get it over with =) - when you can! Cell 650-703-3793</li>
 <li>Try slack first and if no response within one hour then find or call me please =) I am always at my desk</li></td>
 </tr>
 <tr>
