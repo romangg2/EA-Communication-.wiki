@@ -38,7 +38,7 @@ Eric Gunderson (CEO) </td>
 </td> 
 </tr>
 <tr>
-<td>Roy Ng (COO)</td>
+<td>Dan McSwain (VP Brand Marketing)</td>
 <td>Stephanie Barrales</td>
 <td><lu> Communication: <b>Slack</b> 
 <li>Prefers scheduling live to get it over with =) - when you can! Cell 650-703-3793</li>
@@ -55,12 +55,12 @@ Eric Gunderson (CEO) </td>
 <li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
 <tr>
-<td>Zaina Orbai (VP People)</td>
+<td>HR Team</td>
 <td>Lizzy Fonzi</td>
 <td>Communication: <b>Slack</b> </td>
 </tr>
 <tr>
-<td>Sai Sriskandarajah (VP Legal)</td>
+<td>Legal Team</td>
 <td>Lizzy Fonzi</td>
 <td>Communication: <b>Slack</b> </td>
 </tr>
@@ -76,6 +76,15 @@ Eric Gunderson (CEO) </td>
 <td><lu>Communication: <b>Slack</b>
 <li>Christine doesn’t accept leader’s cal invites </li>
 <li>Request a HOLD on the calendar if needed & provide necessary details for the HOLD</li>
+</td></tr>
+<tr>
+<td>Dave Cole (VP Operations & Strategy)</td>
+<td>Bianca Aron</td>
+<td><lu>Communication: <b>Slack</b>
+<li>As much notice as possible</li>
+<li>Slack or meet in person and email is fine if not urgent</li>
+<li><b>Mark URGENT for any request that need immediate attention</b></li>
+<li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
 <tr>
 <td>Barry Sowerwine (VP Sales)</td>
