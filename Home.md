@@ -72,10 +72,10 @@ Eric Gunderson (CEO) </td>
 <li>Request a HOLD on the calendar if needed & provide necessary details for the HOLD</li> </td>
 <tr>
 <td>Marc Prioleau (VP Sales)</td>
-<td>Christine Shieh</td>
-<td><lu>Communication: <b>Slack</b>
-<li>Christine doesn’t accept leader’s cal invites </li>
-<li>Request a HOLD on the calendar if needed & provide necessary details for the HOLD</li>
+<td>Diana McCarley</td>
+<td><lu>Communication: <b>Email</b>
+<li>Please send email with all panelist needed, timezones they are in, duration for each person and she will put together the panel times</li>
+<li>Use Slack if Urgent and provide same details as mentioned above</li>
 </td></tr>
 <tr>
 <td>Dave Cole (VP Operations & Strategy)</td>
@@ -87,9 +87,12 @@ Eric Gunderson (CEO) </td>
 <li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
 <tr>
-<td>TBD (VP)</td>
-<td>N/A</td>
-<td><lu>Communication:</tr>
+<td>Lorna Henri (VP Customer Success)</td>
+<td>Diana McCarley</td>
+<td><lu>Communication: <b>Email</b>
+<li>Please send email with all panelist needed, timezones they are in, duration for each person and she will put together the panel times</li>
+<li>Use Slack if Urgent and provide same details as mentioned above</li>
+</tr>
 <table>
 
 Once a time is provided and approved by the EA, please use the correct template located in Greenhouse. 
