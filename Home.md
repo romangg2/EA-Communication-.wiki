@@ -104,5 +104,25 @@ Once a time is provided and approved by the EA, please use the correct template 
   - Eric will decline interview if not provided with this information. 
   
 
+ **Sending interview invites** to an executive please make sure to follow the rules below:
+ 
 
-**In-Person Onsite**: If the executive is meeting the candidate in-person, please make sure to **REMOVE** the **HANGOUT LINK** from the invite. This will avoid confusion for executives who might think it’s a phone/hangouts interview.
+1. Make sure the **EA is attached to the job** as “interviewer”. They can be placed under “Lite Recruiter” if their executive is the HM for that specific role.
+2. **Remove Google Hangouts** completely from the invite if it’s a **Phone or In-Person Interview**.
+    1. For Phones: Please Add Phone Number in the location. Make sure to add who will be calling as the Subject: Example: Eric to Call Roman
+3. **Provide Background Information** on the candidate:
+    1. (Can be a link to a PaperDoc)
+    2. Who they previously talked to?
+    3. What Round is this? 1st person to meet, 1st Onsite, Final Conversation, ect..
+    4. Any additional context on the candidate.
+4. **Notes from individuals** that talked to the candidate already
+    1. (Can be a link to a PaperDoc)
+    2. Can be from the recruiter and/or anyone else the candidate has spoken with.
+    3. Recruiting is responsible to get feedback from any prior conversations.
+5. Provide **Focus Area & Purpose** of the Call
+    1. What is the Executive interviewing for?
+    2. What are they trying to get out of meeting with the candidate?  
+6. Link to the candidate’s **LinkedIn profile** in the invite
+    1. If the candidate doesn’t have one, please make sure to mention that in the calendar invite under the LinkedIn section.
+
+
