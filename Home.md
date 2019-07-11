@@ -103,8 +103,12 @@ Once a time is provided and approved by the EA, please use the correct template 
   - Needs Paper Doc with why is he involved in the interview panel / what other interviewers thought / what he needs to focus on / Schedule for Onsites
   - Eric will decline interview if not provided with this information. 
   
+________________________________________
 
- **Sending interview invites** to an executive please make sure to follow the rules below:
+# Sending interview invites
+ 
+
+When sending invites to an executive, please make sure to follow the rules below:
  
 
 1. Make sure the **EA is attached to the job** as “interviewer”. They can be placed under “Lite Recruiter” if their executive is the HM for that specific role.
