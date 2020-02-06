@@ -56,7 +56,7 @@ Eric Gunderson (CEO) </td>
 </td></tr>
 <tr>
 <td>Nitin Agrawal (CFO)</td>
-<td>Stephanie BarralesB</td>
+<td>Stephanie Barrales</td>
 <td>Communication: <b>Slack</b>
 <li>Prefers scheduling live to get it over with =) - when you can! Cell 650-703-3793</li>
 <li>Try slack first and if no response within one hour then find or call me please =) I am always at my desk</li></td>
