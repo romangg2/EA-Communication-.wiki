@@ -38,7 +38,7 @@ Eric Gunderson (CEO) </td>
 </td> 
 </tr>
 <tr>
-<td>Dan McSwain (VP Brand Marketing)</td>
+<td>Brynne Henn (Head of Marketing)</td>
 <td>Stephanie Barrales</td>
 <td><lu> Communication: <b>Slack</b> 
 <li>Prefers scheduling live to get it over with =) - when you can! Cell 650-703-3793</li>
@@ -55,9 +55,11 @@ Eric Gunderson (CEO) </td>
 <li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
 <tr>
-<td>HR Team</td>
-<td>N/A</td>
-<td>Communication: </td>
+<td>Nitin Agrawal (CFO)</td>
+<td>Stephanie BarralesB</td>
+<td>Communication: <b>Slack</b>
+<li>Prefers scheduling live to get it over with =) - when you can! Cell 650-703-3793</li>
+<li>Try slack first and if no response within one hour then find or call me please =) I am always at my desk</li></td>
 </tr>
 <tr>
 <td>Legal Team</td>
@@ -71,11 +73,10 @@ Eric Gunderson (CEO) </td>
 <li>Alex doesn’t accept calendar invites. Assume he will attend until Christine indicates otherwise</li>
 <li>Request a HOLD on the calendar if needed & provide necessary details for the HOLD</li> </td>
 <tr>
-<td>Marc Prioleau (VP Sales)</td>
-<td>Diana McCarley</td>
-<td><lu>Communication: <b>Email</b>
-<li>Please send email with all panelist needed, timezones they are in, duration for each person and she will put together the panel times</li>
-<li>Use Slack if Urgent and provide same details as mentioned above</li>
+<td>Paul Goodman (Head of Sales)</td>
+<td>Christine Shieh</td>
+<td><lu>Communication: <b>Slack</b>
+<li>Request a HOLD on the calendar if needed & provide necessary details for the HOLD</li>
 </td></tr>
 <tr>
 <td>Dave Cole (VP Operations & Strategy)</td>
@@ -87,11 +88,11 @@ Eric Gunderson (CEO) </td>
 <li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
 <tr>
-<td>Lorna Henri (VP Customer Success)</td>
-<td>Diana McCarley</td>
-<td><lu>Communication: <b>Email</b>
-<li>Please send email with all panelist needed, timezones they are in, duration for each person and she will put together the panel times</li>
-<li>Use Slack if Urgent and provide same details as mentioned above</li>
+<td>Lorna Henri (VP TAM & Support)</td>
+<td>Bernadette Gonzales</td>
+<td><lu>Communication: <b>Slack</b>
+<li>Message through slack with all necessary information.</li>
+<li>Try slack first and if no response within one hour then findat my desk</li>
 </tr>
 <table>
 
