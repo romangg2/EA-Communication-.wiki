@@ -83,7 +83,7 @@ Eric Gunderson (CEO) </td>
 <td>Bianca Aron</td>
 <td><lu>Communication: <b>Slack</b>
 <li>As much notice as possible</li>
-<li>Slack or meet in person and email is fine if not urgent</li>
+<li>Slack or meet in person and email is fine if not urgent. Feel free to schedule on Dave's calendar if labeled "Working Time", no need to message.</li>
 <li><b>Mark URGENT for any request that need immediate attention</b></li>
 <li>Suggest time first (but include candidate whole availability as well)</li>
 </td></tr>
